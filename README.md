@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Rahul Raj 👋
 
-<!--
-**Rahul-1305/Rahul-1305** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Engineering student interested in Software Engineering, Machine Learning, Artificial Intelligence and Open Source Development.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Programming: Python, Java, JavaScript
+- Machine Learning: TensorFlow, Keras
+- Computer Vision: OpenCV
+- Databases: MySQL, MongoDB
+- Tools: Git, GitHub
+
+## Featured Projects
+
+### Sign Language Recognition System
+Machine learning and computer vision project focused on recognizing sign language gestures.
+
+### Attendance Management System
+Full-stack application built using React, Node.js, Express.js and MongoDB.
+
+## Interests
+
+- Artificial Intelligence
+- Machine Learning
+- Software Engineering
+- Open Source Development
+- Technical Problem Solving
+
+## Connect With Me
+
+GitHub: https://github.com/Rahul-1305
